@@ -8,7 +8,7 @@ Esta aplicación que ves es una manera sencilla de obtener números aleatorios d
 
 ## Descarga
 
-Ve a la sección **Releases** de este repositorio y baja el archivo **NumerosLoteria.jar**.
+Ve a la sección **Releases** de este repositorio justo a la derecha y baja el archivo **NumerosLoteria.jar**.
 
 ---
 
@@ -60,7 +60,7 @@ java -jar ./NumerosLoteria.jar
 
 ## Contacto
 
-Estoy empezando y sé que es simple, pero prometo mejorar 😊
+Estoy empezando y sé que es simple, pero prometo mejorar 😊 Si te apetece, puedes darme una estrellita también...
 
 * **LinkedIn**: [https://www.linkedin.com/in/adrichdev/](https://www.linkedin.com/in/adrichdev/)
 * **GitHub**: [https://github.com/AdrichDev](https://github.com/AdrichDev)
